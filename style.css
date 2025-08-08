@@ -1,0 +1,180 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+nav{
+  margin-left: 188px;
+  margin-top: 48px;
+}
+.logo{
+  display: block;
+  margin-left: -100px;
+}
+.active{
+  display: flex;
+  gap: 20px ;
+  text-decoration: none;
+  color: black;
+  margin-left: 100px;
+}
+.container{
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.box1{
+  display: flex;
+  gap: 20px;
+  font-size: 25px;
+  margin-left: 100px;
+}
+.btn1{
+  margin-left: 188px;
+  margin-top: 135px;
+  font-size: 25px;
+  
+}
+.btn1>button{
+  width: 167px;
+  height: 48px;
+  background-color: #8EADD5;
+  color: white;
+  margin-top: 34px;
+  border-radius: 10px;
+}
+.btn1>p{
+  margin-top: 24px;
+}
+.box2{
+  display: flex;
+  margin-top: 95px;
+}
+.p1{
+  margin-top: 150px;
+  margin-left: 607px;
+  color: grey;
+  font-size: 20px;
+}
+.box3{
+  display: flex;
+  margin-left: 263px;
+  gap: 115px;
+  margin-top: 16px;
+}
+.btn2{
+  font-size: 20px;
+  margin-top: 97px;
+}
+.btn2>p{
+  margin-top: 25px;
+  color: grey;
+  font-style: 20px;
+}
+.box4{
+  display: flex;
+  gap: 179px;
+  margin-top: 136px;
+  margin-left: 188px;
+}
+.box5{
+  display: flex;
+  margin-left: 188px;
+  margin-top: 130px;
+}
+.btn5{
+    margin-top: 90px;
+    margin-left: 140px;
+    font-size: 20px;
+}
+
+.btn5>p{
+  margin-top: 15px;
+  color: grey;
+}
+.baba{
+  display: flex;
+  gap: 50px;
+}
+.box6>p{
+  margin-left: 659px;
+  font-size: 20px;
+}
+.box6>h1{
+  margin-left: 600px;
+  font-size: 50px;
+  margin-top: 15px;
+}
+.bola1{
+  width: 345px;
+  height: 334px;
+  background-color: #DEDCDB80;
+}
+.bola1>img{
+  width: 129px;
+  height: 130px;
+  border-radius: 96.5px;
+  margin-left: 80px;
+}
+
+.bola2{
+  width: 345px;
+  height: 334px;
+  background-color: #DEDCDB80;
+}
+.bola2>img{
+  width: 129px;
+  height: 130px;
+  border-radius: 96.5px;
+  margin-left: 80px;
+}
+.bola3{
+  width: 345px;
+  height: 334px;
+  background-color: #DEDCDB80;
+}
+.bola3>img{
+  width: 129px;
+  height: 130px;
+  border-radius: 96.5px;
+  margin-left: 80px;
+}
+.box7{
+  display: flex;
+  gap: 15px;
+  margin-left: 188px;
+  margin-top: 70px;
+}
+.p4{
+  margin-left: 70px;
+  font-size: 30px;
+  margin-top: 10px;
+}
+.p5{
+  margin-left: 32px;
+  margin-top: 27px;
+  color: grey;
+  font-size: 20px;
+}
+.box8{
+  display: flex;
+  gap: 90px;
+  margin-left: 188px;
+  margin-top: 136px;
+}
+.btn6{
+  font-size: 25px;
+  margin-top: 100px;
+}
+button{
+  width: 167px;
+  height: 48px;
+  background-color: #8EADD5;
+  color: white;
+  margin-top: 34px;
+  border-radius: 10px;
+}
+.btn6>p{
+  margin-top: 16.3px;
+  color: grey;
+}
